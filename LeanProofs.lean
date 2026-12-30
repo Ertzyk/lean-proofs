@@ -1,1 +1,1 @@
-import LeanProofs.Basic
+import LeanProofs.Tactics.CoreTactics
